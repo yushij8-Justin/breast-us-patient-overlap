@@ -1,0 +1,68 @@
+{
+  "comparisons": {
+    "train_vs_test": {
+      "identity_limit": "incomplete_or_proxy_keys",
+      "images_with_missing_keys": 1,
+      "known_keys_in_flagged_pairs": 2,
+      "observed_flagged_pairs": 1,
+      "observed_flags_by_key_relation": {
+        "different_keys": 1,
+        "same_key": 0,
+        "unknown_key": 0
+      },
+      "right_images_in_flagged_pairs": 1,
+      "right_images_with_key_also_on_left": 1,
+      "shared_keys_without_same_key_flag": 1,
+      "shared_known_keys": 1
+    },
+    "train_vs_validation": {
+      "identity_limit": "incomplete_or_proxy_keys",
+      "images_with_missing_keys": 0,
+      "known_keys_in_flagged_pairs": 0,
+      "observed_flagged_pairs": 0,
+      "observed_flags_by_key_relation": {
+        "different_keys": 0,
+        "same_key": 0,
+        "unknown_key": 0
+      },
+      "right_images_in_flagged_pairs": 0,
+      "right_images_with_key_also_on_left": 0,
+      "shared_keys_without_same_key_flag": 0,
+      "shared_known_keys": 0
+    },
+    "validation_vs_test": {
+      "identity_limit": "incomplete_or_proxy_keys",
+      "images_with_missing_keys": 1,
+      "known_keys_in_flagged_pairs": 1,
+      "observed_flagged_pairs": 1,
+      "observed_flags_by_key_relation": {
+        "different_keys": 0,
+        "same_key": 0,
+        "unknown_key": 1
+      },
+      "right_images_in_flagged_pairs": 1,
+      "right_images_with_key_also_on_left": 0,
+      "shared_keys_without_same_key_flag": 0,
+      "shared_known_keys": 0
+    }
+  },
+  "image_screen": "declared_complete",
+  "partitions": {
+    "test": {
+      "images": 3,
+      "images_missing_key": 1,
+      "known_keys": 2
+    },
+    "train": {
+      "images": 2,
+      "images_missing_key": 0,
+      "known_keys": 2
+    },
+    "validation": {
+      "images": 1,
+      "images_missing_key": 0,
+      "known_keys": 1
+    }
+  },
+  "unit_key_type": "case"
+}

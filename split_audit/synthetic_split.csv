@@ -1,0 +1,7 @@
+image_key,unit_key,partition
+a,U1,train
+b,U2,train
+v,U3,validation
+c,U1,test
+d,U4,test
+e,,test
