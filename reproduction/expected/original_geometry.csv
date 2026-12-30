@@ -1,0 +1,5 @@
+lib,level,y,cases,images,square,jpeg,png,rgb,correct,image_rate,case_rate,shared_sizes
+SMC-LUD,linked,0,322,1262,0,1262,0,1262,1262,1.0,1.0,0
+SMC-LUD,linked,1,421,1389,1389,626,763,1389,1389,1.0,1.0,0
+SMC-LUD,primary_test,0,204,204,0,204,0,204,204,1.0,1.0,0
+SMC-LUD,primary_test,1,290,290,290,134,156,290,290,1.0,1.0,0

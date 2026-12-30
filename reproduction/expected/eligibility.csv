@@ -1,0 +1,11 @@
+lib,branch,paired_cases,background,multi,within_clear,clear_rate,within_alarm,cross_only,unpaired,technical_failure,missing_d,all_finite
+BUS-BRA,primary,810,253,811,811,1.0,0,0,1,0,0,True
+BUS-BRA,old300,510,253,511,511,1.0,0,0,1,0,0,True
+BUS-BRA,old391,510,162,511,511,1.0,0,0,1,0,0,True
+BUS-BRA,strict,802,252,811,811,1.0,0,10,0,0,0,True
+BUS-BRA,crop,810,253,811,811,1.0,0,0,1,0,0,True
+BUS-BRA,hog,810,253,811,811,1.0,0,0,1,0,0,True
+SMC-LUD,primary,494,240,503,495,0.9840954274353877,8,0,1,0,0,True
+SMC-LUD,strict,422,225,503,484,0.9622266401590457,19,75,2,0,0,True
+SMC-LUD,crop,494,240,503,494,0.9821073558648111,9,0,0,0,0,True
+SMC-LUD,hog,494,240,503,495,0.9840954274353877,8,0,1,0,0,True
